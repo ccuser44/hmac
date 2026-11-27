@@ -1,6 +1,6 @@
 return {
 	name = "ccuser44/hmac",
-	version = "1.0.0",
+	version = "1.0.1",
 	description = "HMAC implementation for LuvIt. Able to use any HMAC compatible hash function.",
 	tags = { "hmac", "crypto", "cryptography", "hash", "hashing", "verification", "authentication", "ffi" },
 	license = "MIT",
